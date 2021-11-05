@@ -13,5 +13,9 @@ Required dependencies info for nerds
 - inkscape               `(optional for asset rendering)`
 
 ### Installing from source
-Run `./install.sh` to install the default WhiteSur GTK theme pack which includes
+Run
+```
+./install.sh
+```
+to install the default WhiteSur GTK theme pack which includes
 GNOME Shell (Pantheon), Cinnamon, XFWM (XFCE), Metacity, and Plank themes.
