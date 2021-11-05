@@ -1,4 +1,4 @@
-<details> <summary> Required dependencies info for nerds </summary>
+## Required dependencies info for nerds
 
 ### "Install from source" deps
 - sassc
