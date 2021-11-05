@@ -1,5 +1,4 @@
-## Required dependencies info for nerds
-
+Required dependencies info for nerds
 ### "Install from source" deps
 - sassc
 - libglib2.0-dev-bin     `ubuntu 20.04`
