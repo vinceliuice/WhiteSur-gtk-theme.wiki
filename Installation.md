@@ -6,7 +6,7 @@ Required dependencies info for nerds
 - libxml2-utils          `ubuntu 18.04` `debian 10.03` `linux mint 19`
 - glib2-devel            `Fedora` `Redhat`
 
-### Misc deps
+### Misc deps (for tweaks)
 - imagemagick            `(optional for GDM theme tweak)`
 - dialog                 `(optional for installation in dialog mode)`
 - optipng                `(optional for asset rendering)`
