@@ -1,6 +1,6 @@
 Welcome to the WhiteSur-gtk-theme wiki!
 
-## Install
+## [Installation](Installation)
 
 ## Tweaks
 
