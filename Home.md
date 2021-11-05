@@ -1,7 +1,7 @@
 Welcome to the WhiteSur-gtk-theme wiki!
 
-## [Installation](Installation)
+## [Installation](Installation) (安装)
 
-## Tweaks
+## Tweaks（主题自定义）
 
-## Know issues
+## Know issues（已知问题）
